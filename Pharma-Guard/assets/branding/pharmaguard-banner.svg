@@ -1,0 +1,72 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-label="PharmaGuard AI banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06101f"/>
+      <stop offset="55%" stop-color="#0a1a33"/>
+      <stop offset="100%" stop-color="#08131f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6d48a"/>
+      <stop offset="100%" stop-color="#d7a94a"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#8fb3ff" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="480" fill="url(#bg)"/>
+  <rect width="1600" height="480" fill="url(#grid)"/>
+  <ellipse cx="1220" cy="240" rx="330" ry="210" fill="#2dd4bf" fill-opacity="0.06"/>
+  <ellipse cx="1320" cy="180" rx="180" ry="120" fill="#a78bfa" fill-opacity="0.08"/>
+  <!-- molecular/lab motif -->
+  <g transform="translate(1040,70)" stroke="#7dd3fc" stroke-width="2" fill="none" opacity="0.9">
+    <circle cx="170" cy="170" r="118" stroke="url(#accent)" stroke-width="2.5"/>
+    <circle cx="170" cy="170" r="74" stroke="#2dd4bf" stroke-opacity="0.5" stroke-dasharray="8 8"/>
+    <path d="M170 52 L170 10 M170 288 L170 330 M52 170 L10 170 M288 170 L330 170" stroke="#60a5fa"/>
+    <path d="M90 90 L58 58 M250 90 L282 58 M90 250 L58 282 M250 250 L282 282" stroke="#a78bfa"/>
+    <circle cx="170" cy="170" r="18" fill="#0ea5a3" fill-opacity="0.25" stroke="#2dd4bf"/>
+    <circle cx="170" cy="52" r="10" fill="#112a45" stroke="#60a5fa"/>
+    <circle cx="170" cy="288" r="10" fill="#112a45" stroke="#60a5fa"/>
+    <circle cx="52" cy="170" r="10" fill="#112a45" stroke="#60a5fa"/>
+    <circle cx="288" cy="170" r="10" fill="#112a45" stroke="#60a5fa"/>
+    <circle cx="90" cy="90" r="8" fill="#112a45" stroke="#a78bfa"/>
+    <circle cx="250" cy="90" r="8" fill="#112a45" stroke="#a78bfa"/>
+    <circle cx="90" cy="250" r="8" fill="#112a45" stroke="#a78bfa"/>
+    <circle cx="250" cy="250" r="8" fill="#112a45" stroke="#a78bfa"/>
+    <path d="M170 152 L170 62 M152 170 L62 170 M188 170 L278 170 M170 188 L170 278" stroke="#2dd4bf" stroke-opacity="0.7"/>
+    <!-- capsule -->
+    <g transform="translate(360,170) rotate(-20)">
+      <path d="M0 18 a18 18 0 0 1 18-18 h44 v36 H18 A18 18 0 0 1 0 18 Z" fill="#1f3a5f" stroke="#60a5fa"/>
+      <path d="M62 0 h44 a18 18 0 0 1 0 36 H62 Z" fill="#134e4a" stroke="#2dd4bf"/>
+      <line x1="62" y1="0" x2="62" y2="36" stroke="#f6d48a"/>
+    </g>
+    <!-- waveform -->
+    <path d="M350 300 l20 0 l10 -35 l18 70 l12 -55 l10 20 l24 0" fill="none" stroke="#2dd4bf" stroke-width="2.5" filter="url(#glow)"/>
+  </g>
+  <!-- shield mark -->
+  <g transform="translate(92,112)">
+    <path d="M54 6 L102 24 V62 C102 92 84 116 54 130 C24 116 6 92 6 62 V24 Z" fill="#0f2440" stroke="url(#accent)" stroke-width="2.5"/>
+    <path d="M54 20 L88 33 V62 C88 84 74 101 54 112 C34 101 20 84 20 62 V33 Z" fill="#122b45" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <path d="M40 64 L50 74 L70 50" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="54" cy="62" r="28" fill="none" stroke="#f6d48a" stroke-opacity="0.25"/>
+  </g>
+  <!-- text -->
+  <text x="210" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#eef6ff">PharmaGuard AI</text>
+  <text x="212" y="196" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#9cc7e8" letter-spacing="2">PHARMACEUTICAL SAFETY &amp; MEDICINE INTELLIGENCE PLATFORM</text>
+  <rect x="212" y="228" width="420" height="3" rx="2" fill="url(#accent)"/>
+  <text x="212" y="278" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#c7d7ea">AI-assisted pharmacovigilance • Drug safety workflows • Batch traceability</text>
+  <text x="212" y="310" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#c7d7ea">Signal detection • Interaction checks • Regulatory reporting • Audit-ready governance</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#d8e8f8">
+    <rect x="212" y="350" rx="16" ry="16" width="118" height="34" fill="#11283d" stroke="#2dd4bf" stroke-opacity="0.6"/><text x="238" y="372">FastAPI AI</text>
+    <rect x="342" y="350" rx="16" ry="16" width="138" height="34" fill="#11283d" stroke="#60a5fa" stroke-opacity="0.6"/><text x="362" y="372">Spring Boot API</text>
+    <rect x="492" y="350" rx="16" ry="16" width="132" height="34" fill="#11283d" stroke="#a78bfa" stroke-opacity="0.6"/><text x="514" y="372">React Console</text>
+    <rect x="636" y="350" rx="16" ry="16" width="112" height="34" fill="#11283d" stroke="#f6d48a" stroke-opacity="0.6"/><text x="660" y="372">RBAC + Audit</text>
+  </g>
+  <text x="212" y="430" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#7f97b2">Decision-support only. Human review required. Synthetic demo data — not clinical evidence.</text>
+  <text x="1330" y="452" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#7f97b2">© 2026 N J Bala Manikantan</text>
+</svg>

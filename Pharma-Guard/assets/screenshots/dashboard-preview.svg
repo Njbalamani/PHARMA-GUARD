@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-label="PharmaGuard AI dashboard design preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#06101f"/><stop offset="100%" stop-color="#0a1729"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f6d48a"/><stop offset="100%" stop-color="#d7a94a"/></linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <!-- sidebar -->
+  <rect x="0" y="0" width="248" height="900" fill="#08121f" stroke="#14304d"/>
+  <circle cx="52" cy="58" r="20" fill="#0f2a44" stroke="#2dd4bf" stroke-width="2"/>
+  <path d="M44 58l6 6 12-14" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round"/>
+  <text x="84" y="54" font-family="Georgia,serif" font-size="20" fill="#eaf4ff">PharmaGuard</text>
+  <text x="84" y="75" font-family="Arial" font-size="11" fill="#6f8aa6" letter-spacing="2">AI SAFETY CONSOLE</text>
+  <g font-family="Arial" font-size="14" fill="#9fb6cc">
+    <rect x="16" y="120" width="216" height="42" rx="10" fill="#0f2a44" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <text x="44" y="146" fill="#dff8f2">Dashboard</text>
+    <text x="44" y="192">Medicine Catalog</text>
+    <text x="44" y="234">Safety Cases</text>
+    <text x="44" y="276">Signals</text>
+    <text x="44" y="318">Batch Traceability</text>
+    <text x="44" y="360">Interactions</text>
+    <text x="44" y="402">Reports</text>
+    <text x="44" y="444">Audit Trail</text>
+    <text x="44" y="486">Profile</text>
+  </g>
+  <rect x="16" y="820" width="216" height="56" rx="10" fill="#0d1d35" stroke="#1d3a5c"/>
+  <text x="32" y="844" font-family="Arial" font-size="12" fill="#7f97b2">DEMO DATA</text>
+  <text x="32" y="862" font-family="Arial" font-size="12" fill="#c7d7ea">Synthetic only</text>
+  <!-- header -->
+  <text x="288" y="62" font-family="Georgia,serif" font-size="30" fill="#eef6ff">Safety Operations Overview</text>
+  <text x="288" y="88" font-family="Arial" font-size="13" fill="#7f97b2">Decision support • Human review required • Synthetic data</text>
+  <rect x="1160" y="36" width="240" height="42" rx="21" fill="#0d1d35" stroke="#2dd4bf" stroke-opacity="0.4"/>
+  <circle cx="1186" cy="57" r="12" fill="#134e4a" stroke="#2dd4bf"/>
+  <text x="1208" y="62" font-family="Arial" font-size="13" fill="#dff8f2">admin · Administrator</text>
+  <!-- KPI cards -->
+  <g font-family="Arial">
+    <rect x="288" y="112" width="258" height="118" rx="14" fill="#0c1b2e" stroke="#1d3a5c"/>
+    <text x="310" y="142" font-size="12" fill="#7f97b2">TOTAL CASES</text>
+    <text x="310" y="186" font-size="40" fill="#eaf4ff" font-family="Georgia,serif">6</text>
+    <text x="310" y="210" font-size="12" fill="#2dd4bf">Active safety intake</text>
+    <rect x="566" y="112" width="258" height="118" rx="14" fill="#0c1b2e" stroke="#1d3a5c"/>
+    <text x="588" y="142" font-size="12" fill="#7f97b2">OPEN SIGNALS</text>
+    <text x="588" y="186" font-size="40" fill="#f6d48a" font-family="Georgia,serif">2</text>
+    <text x="588" y="210" font-size="12" fill="#f6d48a">Under review</text>
+    <rect x="844" y="112" width="258" height="118" rx="14" fill="#0c1b2e" stroke="#1d3a5c"/>
+    <text x="866" y="142" font-size="12" fill="#7f97b2">TRACKED BATCHES</text>
+    <text x="866" y="186" font-size="40" fill="#9cc7e8" font-family="Georgia,serif">5</text>
+    <text x="866" y="210" font-size="12" fill="#60a5fa">Traceability ready</text>
+    <rect x="1122" y="112" width="278" height="118" rx="14" fill="#0c1b2e" stroke="#1d3a5c"/>
+    <text x="1144" y="142" font-size="12" fill="#7f97b2">AVG PROCESSING</text>
+    <text x="1144" y="186" font-size="40" fill="#c4b5fd" font-family="Georgia,serif">30.0</text>
+    <text x="1144" y="210" font-size="12" fill="#a78bfa">days · received → closed</text>
+  </g>
+  <!-- chart -->
+  <rect x="288" y="258" width="694" height="316" rx="16" fill="#0c1b2e" stroke="#1d3a5c"/>
+  <text x="314" y="292" font-family="Arial" font-size="15" fill="#eaf4ff">Case &amp; Signal Trend</text>
+  <text x="314" y="312" font-family="Arial" font-size="11" fill="#7f97b2">Illustrative series</text>
+  <g stroke="#173352"><path d="M314 360h640M314 420h640M314 480h640M314 540h640"/></g>
+  <path d="M314 520 C380 500 410 470 470 482 C540 494 560 430 630 446 C700 462 730 400 800 414 C870 428 900 372 954 386" fill="none" stroke="url(#accent)" stroke-width="3"/>
+  <path d="M314 548 C370 540 420 520 480 528 C550 538 600 498 660 510 C730 522 780 470 840 482 C900 494 920 452 954 460" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <g font-family="Arial" font-size="11" fill="#7f97b2"><text x="314" y="560">Jan</text><text x="440" y="560">Feb</text><text x="566" y="560">Mar</text><text x="692" y="560">Apr</text><text x="818" y="560">May</text><text x="930" y="560">Jun</text></g>
+  <!-- workflow -->
+  <rect x="1004" y="258" width="396" height="316" rx="16" fill="#0c1b2e" stroke="#1d3a5c"/>
+  <text x="1030" y="292" font-family="Arial" font-size="15" fill="#eaf4ff">Case Workflow</text>
+  <g font-family="Arial" font-size="12">
+    <rect x="1030" y="318" width="344" height="44" rx="9" fill="#10243c" stroke="#3b5b7d"/><text x="1050" y="345" fill="#c7d7ea">DRAFT</text><text x="1300" y="345" fill="#7f97b2">intake</text>
+    <rect x="1030" y="372" width="344" height="44" rx="9" fill="#10243c" stroke="#2dd4bf" stroke-opacity="0.6"/><text x="1050" y="399" fill="#dff8f2">UNDER REVIEW</text><text x="1300" y="399" fill="#2dd4bf">AI assisted</text>
+    <rect x="1030" y="426" width="344" height="44" rx="9" fill="#10243c" stroke="#60a5fa" stroke-opacity="0.6"/><text x="1050" y="453" fill="#dbeafe">APPROVED</text><text x="1300" y="453" fill="#60a5fa">reviewed</text>
+    <rect x="1030" y="480" width="344" height="44" rx="9" fill="#10243c" stroke="#f6d48a" stroke-opacity="0.6"/><text x="1050" y="507" fill="#fdf0cf">CLOSED</text><text x="1300" y="507" fill="#f6d48a">audited</text>
+  </g>
+  <text x="1030" y="552" font-family="Arial" font-size="11" fill="#7f97b2">AI suggests · humans decide</text>
+  <!-- bottom tables -->
+  <rect x="288" y="602" width="552" height="256" rx="16" fill="#0c1b2e" stroke="#1d3a5c"/>
+  <text x="314" y="636" font-family="Arial" font-size="15" fill="#eaf4ff">Recent Safety Cases</text>
+  <g font-family="Arial" font-size="12">
+    <line x1="314" y1="656" x2="814" y2="656" stroke="#173352"/>
+    <text x="314" y="682" fill="#9fb6cc">ICSR-2026-0001</text><text x="610" y="682" fill="#2dd4bf">UNDER REVIEW</text>
+    <text x="314" y="710" fill="#9fb6cc">ICSR-2026-0002</text><text x="610" y="710" fill="#f6d48a">DRAFT</text>
+    <text x="314" y="738" fill="#9fb6cc">ICSR-2026-0003</text><text x="610" y="738" fill="#60a5fa">APPROVED</text>
+    <text x="314" y="766" fill="#9fb6cc">ICSR-2026-0004</text><text x="610" y="766" fill="#a78bfa">CLOSED</text>
+    <text x="314" y="794" fill="#9fb6cc">ICSR-2026-0005</text><text x="610" y="794" fill="#2dd4bf">UNDER REVIEW</text>
+  </g>
+  <rect x="868" y="602" width="532" height="256" rx="16" fill="#0c1b2e" stroke="#1d3a5c"/>
+  <text x="894" y="636" font-family="Arial" font-size="15" fill="#eaf4ff">Batch Traceability</text>
+  <g font-family="Arial" font-size="12">
+    <rect x="894" y="662" width="480" height="60" rx="10" fill="#10243c" stroke="#1d3a5c"/>
+    <text x="912" y="686" fill="#c7d7ea">BATCH-2026-0001</text><text x="912" y="706" fill="#7f97b2">Manufactured → Distributed</text><text x="1260" y="690" fill="#2dd4bf">PASS</text>
+    <rect x="894" y="736" width="480" height="60" rx="10" fill="#10243c" stroke="#1d3a5c"/>
+    <text x="912" y="760" fill="#c7d7ea">BATCH-2026-0002</text><text x="912" y="780" fill="#7f97b2">Quarantine inspection</text><text x="1258" y="764" fill="#f6d48a">CLASS II</text>
+    <text x="894" y="830" font-family="Arial" font-size="11" fill="#7f97b2">Design preview only — not a live screenshot. Synthetic values.</text>
+  </g>
+</svg>

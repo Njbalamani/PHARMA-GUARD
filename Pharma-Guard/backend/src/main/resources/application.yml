@@ -1,0 +1,82 @@
+server:
+  port: ${SERVER_PORT:8080}
+  error:
+    include-message: always
+    include-binding-errors: always
+
+spring:
+  application:
+    name: pharmaguard-api
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/pharmaguard}
+    username: ${DB_USER:pharmaguard}
+    password: ${DB_PASSWORD:pharmaguard}
+    hikari:
+      maximum-pool-size: 10
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+        format_sql: false
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      timeout: 800ms
+      connect-timeout: 800ms
+  cache:
+    type: simple
+  jackson:
+    time-zone: UTC
+    default-property-inclusion: non_null
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 12MB
+
+pharmaguard:
+  jwt:
+    secret: ${JWT_SECRET:pharmaGuardDevJwtSecretKey-ChangeInProduction-0123456789abcdef}
+    expiration-minutes: ${JWT_EXPIRATION_MINUTES:60}
+  upload-dir: ${UPLOAD_DIR:./data/uploads}
+  ai:
+    base-url: ${AI_SERVICE_URL:http://localhost:8000}
+    internal-key: ${AI_INTERNAL_KEY:}
+    timeout-seconds: ${AI_TIMEOUT_SECONDS:20}
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:8081,http://localhost:3000}
+  seed-demo-data: ${SEED_DEMO_DATA:true}
+  rate-limit:
+    login-limit: ${RATE_LIMIT_LOGIN:10}
+    login-window-seconds: 60
+    ai-limit: ${RATE_LIMIT_AI:60}
+    ai-window-seconds: 60
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when_authorized
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+
+logging:
+  level:
+    root: INFO
+    com.pharmaguard: INFO
+    org.springframework.security: WARN

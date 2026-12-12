@@ -1,0 +1,13 @@
+{
+  "service": "pharmaguard-ai",
+  "primary_model": "adverse-event-clf-1.0.0",
+  "versions": {
+    "sklearn": "adverse-event-clf-1.0.0",
+    "torch": "not-installed"
+  },
+  "trained_at": "2026-12-12T05:37:13.277830+00:00",
+  "dataset_sha256": "ecdfa3dc7564b57324da22fddbb7524559126216bc16d76b90c3cc8d7dcc6fb9",
+  "intended_use": "Adverse-event triage and categorization support for human review.",
+  "out_of_scope": "Diagnosis, causality confirmation, regulatory submission decisions.",
+  "owner": "PharmaGuard AI Engineering"
+}

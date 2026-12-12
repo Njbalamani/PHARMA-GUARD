@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-label="PharmaGuard AI system architecture">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#06101f"/><stop offset="100%" stop-color="#0b1829"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7dd3fc"/></marker>
+    <style>
+      .box{fill:#0d1e34;stroke:#2b506f;stroke-width:1.5}
+      .hl{fill:#0f2a44;stroke:#2dd4bf;stroke-width:2}
+      .t{font-family:Arial,Helvetica,sans-serif;fill:#dbeafe;font-size:15px}
+      .s{font-family:Arial,Helvetica,sans-serif;fill:#8aa6c0;font-size:12px}
+      .h{font-family:Georgia,'Times New Roman',serif;fill:#eef6ff;font-size:26px}
+      .l{stroke:#7dd3fc;stroke-width:2;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1400" height="820" fill="url(#bg)"/>
+  <text x="60" y="62" class="h">PharmaGuard AI — System Architecture</text>
+  <text x="60" y="88" class="s">Implemented reference architecture. AI is advisory; human review is required.</text>
+
+  <!-- user -->
+  <rect x="60" y="150" width="240" height="100" rx="14" class="hl"/>
+  <text x="180" y="190" text-anchor="middle" class="t">Safety Console User</text>
+  <text x="180" y="214" text-anchor="middle" class="s">PV / Quality / Admin</text>
+
+  <!-- web -->
+  <rect x="380" y="150" width="270" height="100" rx="14" class="box"/>
+  <text x="515" y="190" text-anchor="middle" class="t">React + TypeScript</text>
+  <text x="515" y="214" text-anchor="middle" class="s">Vite build · role-aware UI</text>
+
+  <!-- proxy -->
+  <rect x="730" y="150" width="250" height="100" rx="14" class="box"/>
+  <text x="855" y="190" text-anchor="middle" class="t">Nginx / Dev Proxy</text>
+  <text x="855" y="214" text-anchor="middle" class="s">/api · SPA fallback · headers</text>
+
+  <!-- api -->
+  <rect x="1060" y="150" width="280" height="100" rx="14" class="hl"/>
+  <text x="1200" y="190" text-anchor="middle" class="t">Spring Boot API</text>
+  <text x="1200" y="214" text-anchor="middle" class="s">JWT · RBAC · validation · audit</text>
+
+  <path class="l" d="M300 200H380"/>
+  <path class="l" d="M650 200H730"/>
+  <path class="l" d="M980 200H1060"/>
+
+  <!-- services -->
+  <rect x="1060" y="330" width="280" height="90" rx="14" class="box"/>
+  <text x="1200" y="366" text-anchor="middle" class="t">Business Services</text>
+  <text x="1200" y="390" text-anchor="middle" class="s">Cases · Drugs · Signals · Batches</text>
+  <text x="1200" y="408" text-anchor="middle" class="s">Interactions · Reports · Analytics</text>
+  <path class="l" d="M1200 250V330"/>
+
+  <!-- db -->
+  <rect x="1060" y="490" width="180" height="100" rx="14" class="box"/>
+  <text x="1150" y="528" text-anchor="middle" class="t">PostgreSQL 16</text>
+  <text x="1150" y="552" text-anchor="middle" class="s">H2 local/test</text>
+  <path class="l" d="M1150 420V490"/>
+
+  <!-- storage -->
+  <rect x="1260" y="490" width="160" height="100" rx="14" class="box"/>
+  <text x="1340" y="528" text-anchor="middle" class="t">Documents</text>
+  <text x="1340" y="552" text-anchor="middle" class="s">controlled files</text>
+  <path class="l" d="M1280 420V490"/>
+
+  <!-- ai -->
+  <rect x="730" y="490" width="250" height="100" rx="14" class="hl"/>
+  <text x="855" y="528" text-anchor="middle" class="t">FastAPI AI Engine</text>
+  <text x="855" y="552" text-anchor="middle" class="s">advisory predictions</text>
+  <path class="l" d="M1060 375H980V540H980"/>
+  <text x="880" y="470" class="s">HTTP JSON · timeouts</text>
+
+  <!-- artifacts -->
+  <rect x="730" y="650" width="250" height="90" rx="14" class="box"/>
+  <text x="855" y="686" text-anchor="middle" class="t">Model Artifacts</text>
+  <text x="855" y="710" text-anchor="middle" class="s">joblib · metrics · model card</text>
+  <path class="l" d="M855 590V650"/>
+
+  <!-- redis -->
+  <rect x="380" y="490" width="250" height="100" rx="14" class="box"/>
+  <text x="505" y="528" text-anchor="middle" class="t">Redis (Compose)</text>
+  <text x="505" y="552" text-anchor="middle" class="s">cache / rate-limit infrastructure</text>
+
+  <!-- audit -->
+  <rect x="380" y="650" width="250" height="90" rx="14" class="box"/>
+  <text x="505" y="686" text-anchor="middle" class="t">Audit Log</text>
+  <text x="505" y="710" text-anchor="middle" class="s">actor · action · entity · time</text>
+  <path class="l" d="M505 590V650"/>
+
+  <text x="60" y="780" class="s">Decision-support only. No real patient data. Synthetic demo records. Not a medical device.</text>
+</svg>

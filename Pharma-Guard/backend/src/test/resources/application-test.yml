@@ -1,0 +1,45 @@
+server:
+  port: 0
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:pharmaguard;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  flyway:
+    enabled: false
+  data:
+    redis:
+      host: localhost
+      port: 6399
+      timeout: 100ms
+      connect-timeout: 100ms
+  cache:
+    type: simple
+
+pharmaguard:
+  upload-dir: ${java.io.tmpdir}/pharmaguard-test-uploads
+  seed-demo-data: true
+  ai:
+    base-url: http://localhost:8099
+    internal-key: test-key
+    timeout-seconds: 2
+  cors:
+    allowed-origins: http://localhost:5173
+  rate-limit:
+    login-limit: 1000
+    login-window-seconds: 60
+    ai-limit: 1000
+    ai-window-seconds: 60
+
+logging:
+  level:
+    root: WARN
+    com.pharmaguard: INFO

@@ -1,0 +1,105 @@
+name: pharmaguard
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-pharmaguard}
+      POSTGRES_USER: ${POSTGRES_USER:-pharmaguard}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-pharmaguard}
+    volumes:
+      - pharmaguard-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-pharmaguard} -d ${POSTGRES_DB:-pharmaguard}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    networks:
+      - pharmaguard
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - pharmaguard-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 4s
+      retries: 10
+    restart: unless-stopped
+    networks:
+      - pharmaguard
+
+  ai:
+    build:
+      context: ../ai-engine
+    environment:
+      USE_TORCH: "0"
+      ARTIFACT_DIR: /app/artifacts
+      DATASET_DIR: /app/datasets
+    expose:
+      - "8000"
+    restart: unless-stopped
+    networks:
+      - pharmaguard
+
+  api:
+    build:
+      context: ../backend
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/${POSTGRES_DB:-pharmaguard}
+      DB_USER: ${POSTGRES_USER:-pharmaguard}
+      DB_PASSWORD: ${POSTGRES_PASSWORD:-pharmaguard}
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+      AI_SERVICE_URL: http://ai:8000
+      AI_INTERNAL_KEY: ${AI_INTERNAL_KEY:-}
+      JWT_SECRET: ${JWT_SECRET:-change-me-in-production-0123456789abcdef0123456789abcdef}
+      JWT_EXPIRATION_MINUTES: ${JWT_EXPIRATION_MINUTES:-60}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:18094,http://localhost:5173}
+      SEED_DEMO_DATA: ${SEED_DEMO_DATA:-true}
+      UPLOAD_DIR: /app/data/uploads
+      SERVER_PORT: "8080"
+    volumes:
+      - pharmaguard-uploads:/app/data/uploads
+    ports:
+      - "${API_PORT:-18093}:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      ai:
+        condition: service_started
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8080/actuator/health || exit 1"]
+      interval: 20s
+      timeout: 5s
+      start_period: 45s
+      retries: 10
+    restart: unless-stopped
+    networks:
+      - pharmaguard
+
+  web:
+    build:
+      context: ../frontend
+    ports:
+      - "${WEB_PORT:-18094}:80"
+    depends_on:
+      api:
+        condition: service_started
+    restart: unless-stopped
+    networks:
+      - pharmaguard
+
+volumes:
+  pharmaguard-db:
+  pharmaguard-redis:
+  pharmaguard-uploads:
+
+networks:
+  pharmaguard:
+    driver: bridge

@@ -1,0 +1,31 @@
+# Node
+node_modules/
+dist/
+
+# Java / Maven
+backend/target/
+*.class
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Runtime data
+data/
+uploads/
+*.log
+hs_err_pid*
+replay_pid*
+
+# Environment & local overrides
+.env
+.env.local
+application-local.yml
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
