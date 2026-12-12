@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-12T05:37:13.277830+00:00",
   "dataset": {
-    "path": "D:\\PharmaGuard-AI\\ai-service\\datasets\\adverse_event_synthetic.csv",
+    "path": "datasets/adverse_event_synthetic.csv",
     "sha256": "ecdfa3dc7564b57324da22fddbb7524559126216bc16d76b90c3cc8d7dcc6fb9",
     "rows": 900,
     "classes": [
